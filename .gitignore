@@ -1,0 +1,5 @@
+dataset/
+*.pth
+__pycache__/
+.DS_Store
+*.pyc
